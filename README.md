@@ -1,5 +1,4 @@
-
-﻿## Lib-DBMS
+## Lib-DBMS
 
 ## Introduction
 
